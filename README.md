@@ -11,7 +11,7 @@ günlük hayatta işe yarayan masaüstü uygulamaları yapmayı seviyorum.
 
 **[Mimo](https://github.com/huseyinadgzl/Mimo)** · Kişisel finans asistanı
 Gelir ve giderleri takip etmeye, bütçeyi düzenli tutmaya yarayan masaüstü uygulaması.
-`React` `Vite` `Electron`
+`React` `Vite` `Electron` · [Windows için indir](https://github.com/huseyinadgzl/Mimo/releases/latest)
 
 **[CikWick](https://github.com/huseyinadgzl/CikWickTutorial)** · 3D platform oyunu
 Bir civcivi yönetip yumurta topladığın, kediden ve ateşten kaçtığın, süreye karşı oynanan bir oyun.
