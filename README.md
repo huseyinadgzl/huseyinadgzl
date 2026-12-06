@@ -1,30 +1,22 @@
-## Merhaba, ben Hüseyin 👋
+## Hi, I'm Hüseyin 👋
 
-Fırat Üniversitesi'nde Yazılım Mühendisliği okuyorum. Unity ile oyun geliştirmeyi ve
-günlük hayatta işe yarayan masaüstü uygulamaları yapmayı seviyorum.
+I'm a Software Engineering student at Fırat University. I enjoy making games with Unity
+and building desktop apps that are useful in everyday life.
 
-**Kullandıklarım:** C# · Unity · JavaScript · React · Electron · Python
-
----
-
-### Projeler
-
-**[Mimo](https://github.com/huseyinadgzl/Mimo)** · Kişisel finans asistanı
-Gelir ve giderleri takip etmeye, bütçeyi düzenli tutmaya yarayan masaüstü uygulaması.
-`React` `Vite` `Electron` · [Windows için indir](https://github.com/huseyinadgzl/Mimo/releases/latest)
-
-**[CikWick](https://github.com/huseyinadgzl/CikWickTutorial)** · 3D platform oyunu
-Bir civcivi yönetip yumurta topladığın, kediden ve ateşten kaçtığın, süreye karşı oynanan bir oyun.
-Durum makineleri, toplanabilir eşyalar, sağlık sistemi, ses ve arayüz yönetimi içeriyor.
-`Unity` `C#`
-
-**Ulukayın** · 2.5D aksiyon-platform metroidvania (ekip projesi, geliştirme sürüyor)
-Altay, Saha ve Eski Türk mitolojisinden beslenen, yeraltından gökyüzüne üç diyarı geçen bir oyun.
-Bu projede Erlik Han boss savaşını, karakterleri ve ara sahneleri geliştiriyorum.
-`Unity 6` `C#`
+**Tools I use:** C# · Unity · JavaScript · React · Electron · Python
 
 ---
 
-### İletişim
+### Projects
 
-GitHub üzerinden ulaşabilirsin.
+| Project | What it is | Built with |
+| --- | --- | --- |
+| **[Mimo](https://github.com/huseyinadgzl/Mimo)** | A personal finance assistant for tracking income, expenses, bills and budgets. Runs fully offline on your computer. [Download for Windows](https://github.com/huseyinadgzl/Mimo/releases/latest) | React, Vite, Electron |
+| **[CikWick](https://github.com/huseyinadgzl/CikWickTutorial)** | A 3D platformer where you play a chick collecting eggs against the clock while avoiding a cat and fire. | Unity, C# |
+| **Ulukayın** | A 2.5D action-platformer metroidvania inspired by Altai, Sakha and Old Turkic mythology. Team project, in development. I work on the Erlik Han boss fight, characters and cutscenes. | Unity 6, C# |
+
+---
+
+### Contact
+
+📫 huseyinadgzel16@gmail.com
